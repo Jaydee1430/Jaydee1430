@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Jerome Rosales, a 4th year IT student at STI College Balayan. I’m an aspiring Mobile/Web developer who loves turning ideas into functional applications. From desktop software to web systems and even game development, I enjoy experimenting with different technologies and learning through hands-on projects.
+Hi, I’m Jerome Rosales, a 4th year IT student at STI College Balayan. A Mobile/Web developer who loves turning ideas into functional applications. From desktop software to web systems and even game development, I enjoy experimenting with different technologies and learning through hands-on projects.
 
 
 
