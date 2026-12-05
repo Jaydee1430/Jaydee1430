@@ -2,7 +2,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=180&section=header&text=Jerome%20Rosales&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20%26%20Mobile%20Developer&descSize=16&descAlignY=62"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=180&section=header&text=Jerome%20Rosales&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20%26%20Mobile%20Developer&descSize=16&descAlignY=62" alt="Jerome Rosales"/>
 
 <a href="https://github.com/Jaydee1430">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=7EE787&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Turning+ideas+into+applications;Web+%26+Mobile+Developer;Build.+Break.+Learn.+Repeat." alt="Typing SVG"/>
@@ -16,8 +16,8 @@
 <p>
   <a href="#-about-me">About</a> ·
   <a href="#-developer-toolkit">Skills</a> ·
-  <a href="#-featured-projects">Projects</a> ·
-  <a href="#-github-analytics">Activity</a>
+  <a href="#-github-analytics">Stats</a> ·
+  <a href="#-contribution-playground">Playground</a>
 </p>
 
 </div>
@@ -100,73 +100,17 @@ applications to experimenting with desktop software and games.
 
 ---
 
-## 📂 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / Sales & Inventory System
-
-A web-based sales and inventory management system
-with a rule-based chatbot.
-
-**Features**
-- Inventory management
-- Point of sale
-- Supplier management
-- Sales reports
-- Rule-based chatbot
-
-<img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,postgres,tailwind&theme=dark"/>
-
-![Type](https://img.shields.io/badge/Type-Capstone-238636?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / Development Playground
-
-A collection of projects and experiments exploring
-different areas of software development.
-
-**Areas of interest**
-- Mobile applications
-- Desktop software
-- Web applications
-- Game development
-
-<img src="https://skillicons.dev/icons?i=kotlin,flutter,cs,java,python&theme=dark"/>
-
-[Explore Repositories →](https://github.com/Jaydee1430?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Jaydee1430&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7EE787&icon_color=7EE787&text_color=C9D1D9&include_all_commits=true&count_private=false"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Jaydee1430&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7EE787&icon_color=7EE787&text_color=C9D1D9&include_all_commits=true&count_private=false" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jaydee1430&layout=compact&hide_border=true&bg_color=0D1117&title_color=7EE787&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jaydee1430&layout=compact&hide_border=true&bg_color=0D1117&title_color=7EE787&text_color=C9D1D9" alt="Most Used Languages"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=Jaydee1430&hide_border=true&background=0D1117&ring=7EE787&fire=7EE787&currStreakLabel=7EE787&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jaydee1430&bg_color=0D1117&color=7EE787&line=238636&point=FFFFFF&area=true&area_color=238636&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=Jaydee1430&hide_border=true&background=0D1117&ring=7EE787&fire=7EE787&currStreakLabel=7EE787&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
 
 </div>
 
@@ -185,30 +129,6 @@ different areas of software development.
 </div>
 
 ---
-
-<details>
-<summary><b>🎮 You found a hidden section!</b></summary>
-
-```javascript
-const developer = {
-  name: "Jerome",
-  curiosity: Infinity,
-  coffee: true,
-  bugs: "it's a feature",
-  giveUp: false
-};
-
-while (developer.curiosity > 0) {
-  build();
-  debug();
-  learn();
-  repeat();
-}
-```
-
-Achievement unlocked: Curious Visitor!
-
-</details>
 
 <div align="center">
 
