@@ -17,7 +17,7 @@
   <a href="#-about-me">About</a> ·
   <a href="#-developer-toolkit">Skills</a> ·
   <a href="#-github-analytics">Stats</a> ·
-  <a href="#-contribution-playground">Playground</a>
+  <a href="#-developer-playground">Playground</a>
 </p>
 
 </div>
@@ -116,15 +116,15 @@ applications to experimenting with desktop software and games.
 
 ---
 
-## 🐍 Contribution Playground
+## 🎮 Developer Playground
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaydee1430/Jaydee1430/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jaydee1430/Jaydee1430/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Jaydee1430/Jaydee1430/output/github-contribution-grid-snake.svg"/>
-</picture>
+<img src="./assets/coding.gif" width="450" alt="Pixel art developer coding animation"/>
+
+<br/>
+
+`Coding • Learning • Creating`
 
 </div>
 
